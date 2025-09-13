@@ -1,0 +1,83 @@
+PALAKALURI AMULYA 
++91 9704923237 ⋄ GUNTUR, ANDHRA PRADESH.
+⋄ amulyapalakaluri10@gmail.com ⋄https://www.linkedin.com/in/amulya-palakaluri-488831257
+
+   OBJECTIVE
+  To obtain a challenging and rewarding position in a dynamic organization where I can utilize my skills and experience to  
+  contribute to the growth and success of the company.
+
+  EDUCATION
+KKR and KSR Institute of Technology and Sciences	     2021 -2025 
+Bachelor of Technology in Computer Science and Engineering (Data Science)
+•	Cumulative GPA: 8.44/10
+Vignan Vidyalayam Junior College.                                                                                                                              2019 – 2021      Intermediate	 
+•	Percentage: 93%
+
+ Auxilium Girls High School.				                            				              2018 – 2019
+State Board – S.S.C
+•	GPA: - 9.3/10
+
+
+  SKILLS
+Technical Skills		Java, Python, C, DSA(basics), SQL.
+Soft Skills		Communication, Leadership, Teamwork, Problem-solving.
+Libraries 		Python Libraries.
+Cloud / Databases		MongoDB.
+Relevant Coursework	Data Structures & Algorithms, Operating System, Database Management System,
+				 Software Engineering.
+
+
+   VIRTUAL INTERNSHIPS
+
+AWS Data Analytics Intern – September-November 2023
+•	As an AWS Data Analytics Intern, you will support our data analytics team in designing, developing, and implementing data solutions using AWS services. You will gain hands-on experience in cloud-based data analytics, data warehousing, and big data processing. This role is ideal for someone passionate about data and eager to learn about cutting-edge cloud technologies.
+
+AWS Cybersecurity Intern – September-November 2023
+•	As a Cybersecurity Intern, I have gained practical experience with AWS AI/ML services and tools.
+•	Professional Development: Developed skills in Cybersecurity, Cloud Computing and Project Management.
+•	Networking Opportunities: Cybersecurity is the practice of protecting system networks.
+
+
+   EXPERIENCE
+  Mobile App Development Train in Brain O Vision	
+•	Developed a fully functional regular, responsive login page.
+•	Technology used for backend: Firebase, Java.
+   
+
+  PROJECTS
+Adaptive Traffic Control System : 
+Adaptive traffic control systems use machine learning algorithms to analyze real-time traffic data from sensors (cameras) . When an emergency vehicle with unique signals ( Lights ,sirens) is detected by AI image/audio recognition, the system adjusts traffic lights to create path, optimizing response  times.  
+Doraemon with Python Turtle :
+Successfully combined programming prowess with artistic glair to create an engaging graphical representation of the      beloved cartoon character using Python Turtle Graphics to draw Doraemon’s iconic features ,including face ,body   and distinctive accessories
+
+    CERTIFICATIONS
+
+•	Certificate has attended the Innovation AI & ML by HACKBOAT
+•	 Successfully Completed Skill oriented course MongoDB from CODETANTRA.                                                                                     
+•	Completed ‘Python 101 for Data Science’ from Cognitive Class (IBM Developer Skills Network).    
+•	NPTEL Certification in Python for Data Science                                            
+•	Certification of participation for attending the One  week Workshop on Android App Development.
+    LEADERSHIP
+•	Student Lead for the play sports like Throwball, Kho-Kho ETC….
+•	I got runner up in the college level sports meet.
+•	I got achievement in the Kho-Kho in the tournaments of 2nd place.
+
+      LANGUAGES
+
+•	English - 80%
+•	Hindi    - 50%
+•	Telugu - 100%
+
+      Declaration
+
+•	I hereby declare that all the above – mentioned information is true and correct to the best of my Knowledge.
+
+								
+
+
+
+            Place:                                                                                  
+            Date:                                                                                                                            Signature
+
+
+

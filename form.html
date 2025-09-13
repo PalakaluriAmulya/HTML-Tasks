@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="./tsrtc.jpg" alt="TSRTC" width="100%">
+    <form action="submit.html" , method="get">
+        <fieldset>
+            <legend>
+                <h2>Applicant Details</h2>
+            </legend>
+            <table border="0" cellpadding="8" cellspacing="0" width="100">
+                <tr>
+                    <td>
+                        <label for="Name">Name*</label>
+                        <input type="text" id="name" name="Name" maxlength="20" required>
+                    </td>
+                    <td>
+                        <label for="Fathers Name">Fathers Name*</label>
+                        <input type="text" id="Fathers Name" name="Name" maxlength="20" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="date">Date Of Birth*</label>
+                        <input type="date" id="Date Of Birth" name="Date Of Birth" required>
+                    </td>
+                    <td><label for="radio">Gender*:</label>
+                        <input type="radio" id="male" name="Gender" value="male">
+                        <label for="male">:male</label>
+                        <input type="radio" id="female" name="Gender" value="female">
+                        <label for="female">:female</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="text">Whatsapp No: *</label>
+                        <input type="text" name="whtsapp No" id="whatsapp no" required>
+                    </td>
+                    <td>
+                        <label for="text">Aadhar No : *</label>
+                        <input type="text" name="Aadhar No" id="Aadhar No" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="file">Photo : *</label>
+                        <input type="file" name="Photo" id="Photo" required>
+                    </td>
+                    <td>
+                        <label for="mail">E-mail Id</label>
+                        <input type="mail" name="mail" id="mail" required>
+                    </td>
+                </tr>
+
+            </table>
+
+        </fieldset>
+        <fieldset>
+            <legend>
+                <h2>Residential Address Details</h2>
+            </legend>
+            <table>
+                <tr>
+                    <td>
+                        <label for="applicant's Adress">Applicant's Address</label>
+                        <textarea name="applicant's address" id="applicant's address"></textarea>
+                    </td>
+                    <td>
+                        <label for="District">District</label>
+                        <select name="District" id="district">
+                            <option value="" disabled option>---option---</option>
+                            <option value="">hyderabad </option>
+                            <option value="">nalgonda</option>
+                            <option value="">Khammam</option>
+                            <option value="">adilabad</option>
+                            <option value="">suryapet</option>
+                            <option value="">rangareddy</option>
+                            <option value="">warangal</option>
+                            <option value="">vikarabad</option>
+                            <option value="">siddipet</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Mandal">Mandal</label>
+                        <select name="Mandal" id="Mandal">
+                            <option value="1">hyderabad </option>
+                            <option value="1">nalgonda</option>
+                            <option value="1">Khammam</option>
+                            <option value="1">adilabad</option>
+                            <option value="1">suryapet</option>
+                            <option value="1">rangareddy</option>
+                            <option value="1">warangal</option>
+                            <option value="1">vikarabad</option>
+                            <option value="1">siddipet</option>
+                        </select>
+                    </td>
+                    <td>
+                        <label for="village">village</label>
+                        <select name="village" id="village">
+                            <option value="1">hyderabad </option>
+                            <option value="1">nalgonda</option>
+                            <option value="1">Khammam</option>
+                            <option value="1">adilabad</option>
+                            <option value="1">suryapet</option>
+                            <option value="1">rangareddy</option>
+                            <option value="1">warangal</option>
+                            <option value="1">vikarabad</option>
+                            <option value="1">siddipet</option>
+                        </select>
+                    </td>
+                <tr>
+                    <td>
+                        <label for="pincode">pincode</label>
+                        <input type="text">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>
+                <h2>Pass Type Details</h2>
+            </legend>
+            <table>
+                <tr>
+                    <label for="city">City</label>
+                    <select name="city" id="city">
+                        <option value="1">hyderabad </option>
+                        <option value="1">nalgonda</option>
+                        <option value="1">Khammam</option>
+                        <option value="1">adilabad</option>
+                        <option value="1">suryapet</option>
+                        <option value="1">rangareddy</option>
+                        <option value="1">warangal</option>
+                        <option value="1">vikarabad</option>
+                        <option value="1">siddipet</option>
+                    </select>
+                </tr>
+                <br>
+                <tr>
+                    <label for="Pass Type">Pass Type</label>
+                    <select name="pass type" id="pass type">
+                        <option value="1">month </option>
+                        <option value="1">3-months</option>
+                        <option value="1">6-months</option>
+                        <option value="1">year</option>
+                    </select>
+                </tr>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>
+                <h2>Mode Of Payment & Pass Collection</h2>
+            </legend>
+            <label for="Payment Mode">Payment Mode</label>
+            <select name="payment mode" id="payment mode">
+                <option value="">phonepay</option>
+                <option value="">credit card</option>
+            </select>
+            <br>
+            <label for="">Payment delivery mode</label>
+            <select name="payment delivery mode " id="payment at delivery mode">
+                <option value="">at counter</option>
+            </select>
+            <br>
+            <label for="">Center at which you want to collect pass</label>
+            <select name="Center at which you want to collect pass" id="Center at which you want to collect pass">
+                <option value="">at hyderabad</option>
+                <option value="1">at nalgonda</option>
+                <option value="1">at Khammam</option>
+                <option value="1">at adilabad</option>
+                <option value="1">at suryapet</option>
+                <option value="1">at rangareddy</option>
+                <option value="1">at warangal</option>
+                <option value="1">at vikarabad</option>
+                <option value="1">at siddipet</option>
+            </select>
+
+
+        </fieldset>
+        <center>
+            <img src="./tsrtcver.jpg" alt="verification" width="45%">
+        </center>
+        <center>
+            <input type="text" name="" id="">
+        </center>
+        <input type="submit">
+</body>
+
+</html>
